@@ -121,6 +121,18 @@ A [life cycle analysis](#evaluating-learn) looks at the harm done at each stage.
 - The product never has to be thrown away
 - The customer uses more tools
 > Less fuel is burned.
+? Why should a designer research the culture of a new market? @1.14.1
+= Colours and symbols may cause offence
+- Every culture likes the same designs
+- Materials have different names there
+- It is needed to work out the profit
+> A meaning can change from one country to another.
+? What usually happens to the price of a material that becomes scarce? @1.14.6
+= It rises
+- It falls
+- It stays the same
+- It becomes free
+> More buyers are competing for less of it.
 `,exam:`
 # A child’s desk @1.14.2, 1.14.4, 1.14.5
 A wooden desk is designed to be used from age 5 to age 12.

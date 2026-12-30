@@ -88,9 +88,9 @@ M. **Link to the style:** Alessi makes everyday kitchen tools playful, so that p
 > Pixar, 1995.
 ? Which studio designed the 2012 Olympic cauldron? @1.15.2
 = Heatherwick Studio
-- Alessi
-- Pixar
-- Tesla
+- Alessi of Italy
+- Pixar Animation Studios
+- Zaha Hadid Architects
 > Many petals joined to make one flame.
 ? What kind of designer was Joe Casely-Hayford? @1.15.2
 = Fashion

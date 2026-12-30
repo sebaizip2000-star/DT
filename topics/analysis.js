@@ -67,9 +67,9 @@ M. Only good points, or no **conclusion**.
 - The park gardener
 > The client asks for the product and pays.
 ? What does marketability mean? @1.15.1
-= How attractive it is to buyers
-- How many shops sell it
-- How it is transported
+= How much it appeals to buyers
+- How many different shops sell it
+- How it is moved to the shops
 - How it was tested
 > It asks why people would buy it.
 ? Why analyse existing products? @1.15.1

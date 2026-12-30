@@ -7,7 +7,7 @@ Try each cam and follower. The graph shows how high the follower is during one f
 | Cam | How the follower moves | Used in |
 | **Pear-shaped** | Stays still for about half a turn, then rises and falls | Car engine valves |
 | **Eccentric** (circular) | Rises and falls **smoothly** all the time | Pumps, moving toys |
-| **Drop** (snail) | Rises **slowly**, then **drops suddenly** | Hammer toys, music boxes |
+| **Drop** (snail) | Rises **slowly**, then **drops suddenly** | Hammer toys, clock strikers |
 - When the follower stays still, it is called a **dwell**.
 - A drop cam can turn **one way only**. If it turned backwards, the follower would jam against the step.
 

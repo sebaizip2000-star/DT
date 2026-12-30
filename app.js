@@ -127,7 +127,7 @@ function stop(x){
  const items=x.from.flatMap(([t,ids])=>{const sp=new Set(ids.flatMap(id=>TOPICS[t].sections.find(y=>y.id===id).spec));return TOPICS[t].quiz.map((q,n)=>[t,n,q[3]]).filter(q=>sp.has(q[2]));});
  app.innerHTML=`<div class="band topic"><div>${ART[sub(x.from[0][0]).sec.n]}<p class="crumb"><a href="#emergency">Emergency course</a> · stop ${i+1} of ${stops.length}</p><h1>${x.name}</h1><p>${x.why}</p></div></div><div class="tbar"><div><nav class="steps" aria-label="Stops">${prev?`<a href="#emergency-${prev.id}" aria-label="Previous stop: ${prev.name}">←</a>`:'<span></span>'}<span class="stopno"><span class="lg">Stop </span>${i+1} of ${stops.length}</span>${next?`<a href="#emergency-${next.id}" aria-label="Next stop: ${next.name}">→</a>`:''}</nav>${views()}</div></div>
  <div class="wrap" id="tab"><div class="learn"><nav class="toc" aria-label="On this page"><button data-s="e-need">What to know first</button>${parts.map(p=>`<button data-s="e-${p.t}-${p.s.id}">${p.s.nav}</button>`).join('')}<button data-s="e-check">Quick check</button></nav><div class="body"><p id="modesay" role="status"></p>
- <section id="e-need"><h2>What to know first</h2>${blocks(x.need)}<aside class="exam"><h4>Where the marks go</h4>${blocks(x.lose)}</aside></section>
+ <section id="e-need"><h2>What to know first</h2>${blocks(x.need)}<aside class="exam"><h4>What loses marks</h4>${blocks(x.lose)}</aside></section>
  ${parts.map((p,n)=>`<section id="e-${p.t}-${p.s.id}"><p class="pts">${many?sub(p.t).name+' · ':''}Spec ${p.s.spec.join(', ')}</p>${f(p.s.html)}</section>`).join('')}
  <section id="e-check"><h2>Quick check</h2><div class="qz" id="qz"></div><div class="bar" id="end"></div></section></div></div></div>`;
  viewer($('.body')); lively($('#tab')); toc($('.toc'));

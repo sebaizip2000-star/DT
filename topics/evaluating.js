@@ -79,8 +79,8 @@ Do not stop at saying what an LCA is. The marks are for how its **results are us
 - The cost of transporting a product
 > Mostly carbon dioxide.
 ? Which question is about manufacturing capability? @1.2.1
-= Do we have the machines to make it?
-- Do people want to buy it?
+= Do we have the right machines?
+- Do enough people want to buy it?
 - Can we pay for it?
 - Will it be ready by June?
 > It is about equipment and skills.
