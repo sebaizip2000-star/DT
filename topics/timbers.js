@@ -110,8 +110,8 @@ Where a timber comes from affects the **cost and pollution of transport**. Mahog
 > Cedar has oils and larch has resin.
 ? What is chipboard usually covered with? @7.2.3
 = Veneer or plastic laminate
-- Wax or oil
-- Glass fibre
+- Several coats of clear wax
+- A layer of glass fibre
 - Shellac
 > It hides the rough chips and protects the board.
 ? What is the main advantage of chipboard? @7.2.3
